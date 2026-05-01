@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Michael — Personal Page</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+```
+:root {
+  --cream: #f5f0e8;
+  --ink: #1a1410;
+  --rust: #c0502a;
+  --warm-mid: #8a7560;
+  --card-bg: #fff9f2;
+}
+
+body {
+  background-color: var(--cream);
+  color: var(--ink);
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 300;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* ── BACKGROUND TEXTURE ── */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background-image:
+    radial-gradient(circle at 15% 20%, rgba(192,80,42,0.07) 0%, transparent 50%),
+    radial-gradient(circle at 85% 75%, rgba(138,117,96,0.09) 0%, transparent 45%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+main {
+  position: relative;
+  z-index: 1;
+  max-width: 780px;
+  margin: 0 auto;
+  padding: 60px 24px 80px;
+}
+
+/* ── HEADER ── */
+header {
+  margin-bottom: 64px;
+  animation: fadeUp 0.8s ease both;
+}
+
+.eyebrow {
+  font-size: 0.7rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--rust);
+  margin-bottom: 16px;
+}
+
+h1 {
+  font-family: 'DM Serif Display', serif;
+  font-size: clamp(3rem, 8vw, 5.5rem);
+  line-height: 1.0;
+  color: var(--ink);
+  margin-bottom: 20px;
+}
+
+h1 em {
+  font-style: italic;
+  color: var(--rust);
+}
+
+.tagline {
+  font-size: 1.05rem;
+  color: var(--warm-mid);
+  max-width: 480px;
+  line-height: 1.7;
+}
+
+/* ── DIVIDER ── */
+.divider {
+  width: 48px;
+  height: 2px;
+  background: var(--rust);
+  margin: 40px 0;
+  animation: fadeUp 0.8s 0.1s ease both;
+}
+
+/* ── SECTIONS ── */
+section {
+  margin-bottom: 52px;
+  animation: fadeUp 0.8s ease both;
+}
+
+section:nth-child(2) { animation-delay: 0.15s; }
+section:nth-child(3) { animation-delay: 0.25s; }
+section:nth-child(4) { animation-delay: 0.35s; }
+section:nth-child(5) { animation-delay: 0.45s; }
+
+h2 {
+  font-family: 'DM Serif Display', serif;
+  font-size: 1.6rem;
+  color: var(--ink);
+  margin-bottom: 16px;
+}
+
+p {
+  font-size: 1rem;
+  line-height: 1.8;
+  color: #3d3028;
+  max-width: 600px;
+}
+
+/* ── SKILLS PILLS ── */
+.pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+.pill {
+  background: var(--card-bg);
+  border: 1px solid rgba(192,80,42,0.25);
+  color: var(--ink);
+  padding: 6px 16px;
+  border-radius: 999px;
+  font-size: 0.88rem;
+  letter-spacing: 0.01em;
+  transition: background 0.2s, border-color 0.2s;
+}
+
+.pill:hover {
+  background: var(--rust);
+  color: #fff;
+  border-color: var(--rust);
+}
+
+/* ── CONTACT LINKS ── */
+.contact-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 8px;
+}
+
+.contact-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--rust);
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 500;
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.2s;
+}
+
+.contact-links a:hover {
+  border-bottom-color: var(--rust);
+}
+
+/* ── FOOTER ── */
+footer {
+  margin-top: 80px;
+  padding-top: 24px;
+  border-top: 1px solid rgba(138,117,96,0.3);
+  font-size: 0.8rem;
+  color: var(--warm-mid);
+  animation: fadeUp 0.8s 0.5s ease both;
+}
+
+/* ── ANIMATION ── */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ── RESPONSIVE ── */
+@media (max-width: 480px) {
+  main { padding: 40px 20px 60px; }
+}
+```
+
+  </style>
+</head>
+<body>
+<main>
+
+  <!-- ═══ HEADER ═══ -->
+
+  <header>
+    <p class="eyebrow">Welcome to my corner of the web</p>
+    <h1>Hi, I'm<br><em>Michael.</em></h1>
+    <p class="tagline">
+      A short sentence about who you are and what you're about goes right here.
+      Make it warm, genuine, and you.
+    </p>
+  </header>
+
+  <div class="divider"></div>
+
+  <!-- ═══ ABOUT ═══ -->
+
+  <section>
+    <h2>About Me</h2>
+    <p>
+      Write a few sentences about yourself here. Where are you from? What do you do?
+      What are you passionate about? Keep it conversational — this is a chance for
+      visitors to feel like they know you a little before scrolling further.
+    </p>
+  </section>
+
+  <!-- ═══ SKILLS / INTERESTS ═══ -->
+
+  <section>
+    <h2>Skills &amp; Interests</h2>
+    <p>A few things I know, love, or am always learning:</p>
+    <div class="pills">
+      <!-- ✏️ Replace these with your own skills/hobbies -->
+      <span class="pill">Communication</span>
+      <span class="pill">Team Coordination</span>
+      <span class="pill">Project Planning</span>
+      <span class="pill">Travel</span>
+      <span class="pill">Technology</span>
+      <span class="pill">Problem Solving</span>
+    </div>
+  </section>
+
+  <!-- ═══ CONTACT ═══ -->
+
+  <section>
+    <h2>Get in Touch</h2>
+    <p>I'd love to connect. Reach out through any of the links below.</p>
+    <div class="contact-links">
+      <!-- ✏️ Replace href values with your real links -->
+      <a href="mailto:you@example.com">✉️ Email Me</a>
+      <a href="https://linkedin.com/in/yourprofile" target="_blank">💼 LinkedIn</a>
+      <a href="https://twitter.com/yourhandle" target="_blank">𝕏 Twitter / X</a>
+    </div>
+  </section>
+
+  <!-- ═══ FOOTER ═══ -->
+
+  <footer>
+    <p>© 2026 Michael. Made with care.</p>
+  </footer>
+
+</main>
+</body>
+</html>
+
